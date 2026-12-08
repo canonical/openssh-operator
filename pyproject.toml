@@ -30,8 +30,8 @@ dependencies = [
 dev = [
     # Testing
     "coverage[toml]",
-    "jubilant>=1.8,<2",
-    "ops[testing] ~= 3.10",
+    "jubilant ~= 1.15",
+    "ops[testing] ~= 3.0",
     "pyfakefs",
     "pytest",
     "pytest-jubilant-bdd ~= 0.21",

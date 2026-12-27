@@ -22,7 +22,7 @@ dependencies = [
     "charmed-hpc-libs[interfaces] ~= 0.8",
     "charmed-hpc-libs[ops] ~= 0.8",
     "charmed-openssh-ssh-config-interface",
-    "ops ~= 3.10",
+    "ops~=3.11",
     "pydantic ~= 2.14",
 ]
 
@@ -30,7 +30,7 @@ dependencies = [
 dev = [
     # Testing
     "coverage[toml]",
-    "jubilant ~= 1.15",
+    "jubilant~=1.16",
     "ops[testing] ~= 3.10",
     "pyfakefs",
     "pytest",

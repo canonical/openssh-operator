@@ -24,7 +24,7 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "charmed-hpc-libs[interfaces] ~= 0.4",
-    "ops~=3.10",
+    "ops~=3.11",
     "pydantic ~= 2.0",
 ]
 
